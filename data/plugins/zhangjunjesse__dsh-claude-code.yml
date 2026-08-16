@@ -1,0 +1,6 @@
+url: https://github.com/zhangjunjesse/dsh-claude-code
+name: zhangjunjesse/dsh-claude-code
+category: tools
+description:
+  en: Delegate self-contained coding subtasks to your local Claude Code subscription via the official Agent SDK, with resume support for multi-turn iteration.
+  zh: 把自包含的编码子任务委派给本地 Claude Code 订阅（官方 Agent SDK）执行并回传 DSH，支持 resume 跨轮记忆迭代。
